@@ -1,0 +1,25 @@
+# Core dependencies
+torch==2.1.1
+torchvision==0.16.1
+numpy<2.0
+scipy
+scikit-image
+scikit-learn
+
+# Data handling
+pillow
+nibabel
+
+# Utilities
+tqdm
+pyyaml
+einops
+
+# Optional: official mamba-ssm (Linux + CUDA only)
+# mamba-ssm==1.2.2
+# causal-conv1d>=1.2.0
+
+# For A100 training
+# Install manually:
+# pip install torch==2.1.1 torchvision==0.16.1 --index-url https://download.pytorch.org/whl/cu118
+# pip install mamba-ssm==1.2.2 --no-build-isolation

@@ -1,0 +1,27 @@
+data:
+  root: /home/liubin/datasets/ACDC
+  image_size: 256
+  num_classes: 4
+  train_ratio: 0.7
+  val_ratio: 0.1
+  seed: 42
+  num_workers: 8
+
+model:
+  name: dg_mamba_unet
+  in_channels: 1
+  num_classes: 4
+  base_channels: 32
+  mamba_d_state: 16
+  mamba_d_conv: 4
+  mamba_expand: 2
+
+train:
+  batch_size: 8
+  epochs: 50
+  lr: 0.0001
+  weight_decay: 0.00001
+  save_dir: /home/liubin/dg_mamba_project/runs/acdc_dg_mamba_unet_a100
+
+eval:
+  amp: true
